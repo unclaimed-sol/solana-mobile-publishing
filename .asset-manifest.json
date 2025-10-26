@@ -1,0 +1,39 @@
+{
+  "assets": {
+    "./media/app_icon.png": {
+      "path": "./media/app_icon.png",
+      "sha256": "qDM/YKgul425Gzx5ls1L7F/c6K00WlOHlXJw13RHda0=",
+      "uri": "https://arweave.net/3aLdIwuPjl8mxB8O_lgRPRAanTK-CimTM_eSsmWHgs0"
+    },
+    "./files/app-release-signed.apk": {
+      "path": "./files/app-release-signed.apk",
+      "sha256": "J9lSsqB3EiNk/HM6i1HD1L3Jbh+S8rcSYqab9Ri5EL0=",
+      "uri": "https://arweave.net/ojx2CK-IG3xcWeKxSIPCvHwYkazViVLd8ERo2jUa5t8"
+    },
+    "./media/banner.jpg": {
+      "path": "./media/banner.jpg",
+      "sha256": "m8aALtG65s8C82mKx3WvkH5HHjB3V9kttfyGOdt1Bzs=",
+      "uri": "https://arweave.net/PDXdUIpdjGUIVV8ZZwEGNR4S9RDlpxH7l7HpB77xYLk"
+    },
+    "./media/screenshot_1.png": {
+      "path": "./media/screenshot_1.png",
+      "sha256": "eLi9nKwocyzcKS/nMh7WB9kE6CO7B5rLjQqnA5vAIDM=",
+      "uri": "https://arweave.net/Nrvq9A6AkFh77qRU_oE6_bUyY1vVIrhIXh3hSZG1xf0"
+    },
+    "./media/screenshot_2.png": {
+      "path": "./media/screenshot_2.png",
+      "sha256": "A/+pINmaj4NUGomAJCEFMCX6Jvf+ocGDtYorWu6DWB4=",
+      "uri": "https://arweave.net/doRUjTmy17kXquNs_2jgjWu-ob3H5ck_Hy92tDRid-s"
+    },
+    "./media/screenshot_3.png": {
+      "path": "./media/screenshot_3.png",
+      "sha256": "AnSbj26y4A5WU8V4QvIlxLs95hKPqyAcXyCW7DSbkzI=",
+      "uri": "https://arweave.net/Nn334uIFB-ab73NWUlvNjpn67NrE18DNGS_8fEgObo8"
+    },
+    "./media/screenshot_4.png": {
+      "path": "./media/screenshot_4.png",
+      "sha256": "w2gnlbQ7KgMhvqzFa5+0NXBzDuO44+H3rNzyYMhXR5E=",
+      "uri": "https://arweave.net/WLrvQ8VjcAIhUo5XNCYuoD4-PWsABAKnErvi5JtKxvM"
+    }
+  }
+}

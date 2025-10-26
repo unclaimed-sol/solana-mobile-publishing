@@ -1,0 +1,57 @@
+publisher:
+  name: Unclaimed SOL
+  website: https://unclaimedsol.com/
+  email: marketing@unclaimedsol.com
+  support_email: marketing@unclaimedsol.com
+app:
+  name: Unclaimed SOL
+  address: 7uyj8ySfBvJyhuAiDHH93mUiYnHz7dYWD3mwtPmbkf2z
+  android_package: com.unclaimedsol.app
+  urls:
+    license_url: https://github.com/unclaimed-sol/spl-burn-close-sdk
+    copyright_url: https://gemwallet.com/privacy/
+    privacy_policy_url: https://blog.unclaimedsol.com/privacy-policy/
+    website: https://unclaimedsol.com/
+  media:
+    - purpose: icon
+      uri: ./media/app_icon.png
+release:
+  address: J7gwjrU74kMD1ZgoT71pubcWZZeMWyYpe3rmQm52qPCQ
+  media:
+    - purpose: icon
+      uri: ./media/app_icon.png
+    - purpose: banner
+      uri: ./media/banner.jpg
+    - purpose: screenshot
+      uri: ./media/screenshot_1.png
+    - purpose: screenshot
+      uri: ./media/screenshot_2.png
+    - purpose: screenshot
+      uri: ./media/screenshot_3.png
+    - purpose: screenshot
+      uri: ./media/screenshot_4.png
+  files:
+    - purpose: install
+      uri: ./files/app-release-signed.apk
+  catalog:
+    en-US:
+      name: Unclaimed SOL
+      short_description: Your Safe Place to Claim SOL
+      long_description: Unclaimed SOL is a secure tool for Solana users to recover forgotten or unclaimed SOL from token accounts or (old) Solana programs. It scans connected wallets for inactive balances and helps users reclaim them without ever sharing private keys or seed phrases.
+      new_in_version: New release.
+      saga_features: None yet.
+  android_details:
+    cert_fingerprint: 0fbbdf349c2659b3fafd1425f53b23e5292a608f9f01cf9d82587f40b1c4bcde
+    min_sdk: 21
+    version: '2'
+    version_code: 2
+    locales:
+      - en-US
+solana_mobile_dapp_publisher_portal:
+  testing_instructions: You can close any empty token accounts to test the app. Simple way would also be to buy a lot valued token (less than a dollar) and use the tool to burn + close it for a reward.
+lastSubmittedVersionOnChain:
+  address: J7gwjrU74kMD1ZgoT71pubcWZZeMWyYpe3rmQm52qPCQ
+  version_code: 2
+  apk_hash: J9lSsqB3EiNk/HM6i1HD1L3Jbh+S8rcSYqab9Ri5EL0=
+lastUpdatedVersionOnStore:
+  address: J7gwjrU74kMD1ZgoT71pubcWZZeMWyYpe3rmQm52qPCQ
