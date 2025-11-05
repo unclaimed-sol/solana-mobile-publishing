@@ -9,7 +9,7 @@ app:
   android_package: com.unclaimedsol.app
   urls:
     license_url: https://github.com/unclaimed-sol/spl-burn-close-sdk
-    copyright_url: https://gemwallet.com/privacy/
+    copyright_url: https://blog.unclaimedsol.com/privacy-policy/
     privacy_policy_url: https://blog.unclaimedsol.com/privacy-policy/
     website: https://unclaimedsol.com/
   media:
