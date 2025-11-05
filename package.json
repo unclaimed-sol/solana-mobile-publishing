@@ -11,6 +11,6 @@
   "license": "ISC",
   "packageManager": "pnpm@10.19.0",
   "devDependencies": {
-    "@solana-mobile/dapp-store-cli": "^0.14.0"
+    "@solana-mobile/dapp-store-cli": "^0.15.0"
   }
 }

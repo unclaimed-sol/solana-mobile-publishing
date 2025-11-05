@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@solana-mobile/dapp-store-cli':
-        specifier: ^0.14.0
-        version: 0.14.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        specifier: ^0.15.0
+        version: 0.15.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
 
 packages:
 
@@ -762,13 +762,13 @@ packages:
   '@so-ric/colorspace@1.1.6':
     resolution: {integrity: sha512-/KiKkpHNOBgkFJwu9sh48LkHSMYGyuTcSFK/qMBdnOAlrRJzRSXAOFB5qwzaVQuDl8wAvHVMkaASQDReTahxuw==}
 
-  '@solana-mobile/dapp-store-cli@0.14.0':
-    resolution: {integrity: sha512-D2Inte1CN4pImExdC/1Vc1k8U0IjmVxB/wfLS5CW14Xux58T/CPXhzQIeySDsS6JUb7yxQN++MydstxJ6vj8OQ==}
+  '@solana-mobile/dapp-store-cli@0.15.0':
+    resolution: {integrity: sha512-7lZGDU8syOUABo9sEwwbgJ6900HUas/ALXYMJNgPQeMbBn8KLiOZPJuwTS3HpMoKAcBDU9c3LhahATkLCtDqCQ==}
     engines: {node: '>=18'}
     hasBin: true
 
-  '@solana-mobile/dapp-store-publishing-tools@0.14.0':
-    resolution: {integrity: sha512-IyE10PZUpiUwfErflLvW1fLMPDZ8+CShuR1YTHMG+mmJHgvGRUbMsih03yX8IIz9NZVqZKu2AIM0DiaypnTvnw==}
+  '@solana-mobile/dapp-store-publishing-tools@0.15.0':
+    resolution: {integrity: sha512-CQtL2E4kzAhvy+Y7efXUUXppfCnP06H7zae2e9CEqTj7xNOORbfYUuGmzkovOGSoEIBeXulPZX6TvDTpN/lPxQ==}
     engines: {node: '>=18'}
 
   '@solana/buffer-layout-utils@0.2.0':
@@ -4305,12 +4305,12 @@ snapshots:
       color: 5.0.2
       text-hex: 1.0.0
 
-  '@solana-mobile/dapp-store-cli@0.14.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@solana-mobile/dapp-store-cli@0.15.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
       '@ardrive/turbo-sdk': 1.33.0(bufferutil@4.0.9)(debug@4.4.3)(utf-8-validate@5.0.10)
       '@aws-sdk/client-s3': 3.917.0
       '@metaplex-foundation/js-plugin-aws': 0.20.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@solana-mobile/dapp-store-publishing-tools': 0.14.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@solana-mobile/dapp-store-publishing-tools': 0.15.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@solana/web3.js': 1.92.1(bufferutil@4.0.9)(utf-8-validate@5.0.10)
       '@types/semver': 7.7.1
       ajv: 8.17.1
@@ -4340,7 +4340,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@solana-mobile/dapp-store-publishing-tools@0.14.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@solana-mobile/dapp-store-publishing-tools@0.15.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
       '@metaplex-foundation/js': 0.20.0(@types/node@22.7.5)(arweave@1.15.7)(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@solana/web3.js': 1.68.0(bufferutil@4.0.9)(utf-8-validate@5.0.10)
